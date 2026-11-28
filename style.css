@@ -78,14 +78,20 @@ nav{
 
 .hero-content {
     max-width: 650px;
+    line-height: 1.2;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #c99ab5;
+  margin-bottom: 25px;
 }
 
 .hero-subtitle{
     font-size: 55px;
-    letter-spacing: 4px;
-    text-transform: uppercase;
-    color:#c99ab5;                                                              
-    margin-bottom: 25px;
+    line-height: 1.2;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #c99ab5;
+  margin-bottom: 25px;
 }
 
 .hero h1{
