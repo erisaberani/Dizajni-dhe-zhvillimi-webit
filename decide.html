@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Decide for Me | Somewhere </title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">somewhere.</a>
+
+            <div class="nav-links">
+                <a href="index.html">Discover</a>
+                <a href="decide.html">Decide for Me</a>
+                <a href="map.html">Map</a>
+                <a href="favorites.html">Favorites</a>
+            </div>
+
+            <a href="login.html" class="login-link">Sign In</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="decide-container">
+            <div class="decide-heading">
+
+                <p class="small-title">LET US HELP YOU</p>
+
+                <h1>Not sure where to go?</h1>
+
+                <p>
+                    Tell us how you feel today and we'll find the perfect place for you.
+                </p>
+            </div>
+
+            <section class="mood-section">
+
+                <h2>What's your mood today?</h2>
+
+                <div class="mood-cards">
+                    
+                    <article class="mood-card">
+
+                        <input type="radio" name="mood"
+                        id="relaxed" value="relaxed">
+
+                        <label for="relaxed">
+                            <span class="mood-icon">🌿</span>
+
+                            <h3>Relaxed</h3>
+
+                            <p>Peaceful places and nature.</p>
+                        </label>
+                    </article>
+
+                    <article class="mood-card">
+
+                        <input type="radio" name="mood" 
+                        id="adventure" value="adventure">
+
+                        <label for="adventure">
+
+                            <span class="mood-icon">⛰️</span>
+
+                            <h3>Adventurous</h3>
+
+                            <p>Explore and try something new.</p>
+                        </label>
+                    </article>
+
+                    <article class="mood-card">
+
+                        <input type="radio" name="mood"
+                        id="social" value="social">
+
+                        <label for="social">
+
+                            <span class="mood-icon">☕</span>
+
+                            <h3>Social</h3>
+
+                            <p>Meet friends and enjoy the city.</p>
+                        </label>
+                    </article>
+
+                    <article class="mood-card">
+
+                        <input type="radio" name="mood"
+                        id="romantic" value="romantic">
+
+                        <label for="romantic">
+
+                            <span class="mood-icon">♡</span>
+
+                            <h3>Romantic</h3>
+
+                            <p>Beatiful places and special moments.</p>
+                        </label>
+                    </article>
+                </div>
+
+                <button type="button"  id="decideBtn">
+                    Find My Place
+                </button>
+            </section>
+
+            <section id="result" class="result-section">
+
+                <h2 id="resultTitle"></h2>
+
+                <p id="resultText"></p>
+            </section>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 somewhere.All rights reserved.</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
