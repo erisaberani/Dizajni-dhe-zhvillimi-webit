@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #F5EFEB;
+    font-family: 'Arial', sans-serif;
+    color:#292929
+}
+
+header{
+    padding: 25px 7%;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.logo{
+    font-size: 26px;
+    font-weight: bold;
+    color: #292929;
+    text-decoration: none;
+}
+.nav-links a,
+.login-btn{
+    text-decoration: none;
+    color: #292929;
+    margin-left: 20px;
+    font-size: 16px;
+}
+
+.signup-btn{
+    background-color: #292929;
+    color: #fff;
+    padding: 12px 22px;
+    border-radius: 25px;
+    text-decoration: none;
+}
+.login-btn{
+    margin-left: 15px;
+}
+
+.hero {
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-subtitle{
+    font-size: 65px;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.hero h1{
+    font-size: 65px;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.hero-description{
+    font-size: 18px;
+    line-height: 1.7;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.explore-btn{
+    display: inline-block;
+    background-color: #a47791;
+    color: #fff;
+    padding: 15px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+}
