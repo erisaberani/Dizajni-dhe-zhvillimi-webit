@@ -6,8 +6,8 @@
 
 body{
     background-color: #F5EFEB;
-    font-family: 'Arial', sans-serif;
-    color:#292929
+    font-family: Georgia, serif;
+    color:#D8B5C5
 }
 
 header{
@@ -36,8 +36,8 @@ nav{
 }
 
 .signup-btn{
-    background-color: #292929;
-    color: #fff;
+    background-color: #D8B5C5;
+    color: #1d1d1d;
     padding: 12px 22px;
     border-radius: 25px;
     text-decoration: none;
@@ -51,29 +51,42 @@ nav{
     display: flex;
     align-items: center;
     padding: 60px 10%;
+    background-image: url("images/Gemini_Generated_Image_dgy0d6dgy0d6dgy0.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: rgba(30, 20, 35, 0.2);
 }
+
 
 .hero-content {
     max-width: 650px;
 }
 
 .hero-subtitle{
-    font-size: 65px;
-    line-height: 1.1;
+    font-size: 55px;
+    lettter-spacing: 4px;
+    text-transform: uppercase;
+    color:#ffffff
     margin-bottom: 25px;
 }
 
 .hero h1{
-    font-size: 65px;
-    line-height: 1.1;
+    font-family: Georgia, serif;
+    font-size: 68px;
+    font-weight: 500;
+    line-height: 1.15;
+    color: #ffffff;
     margin-bottom: 25px;
+    max-width: 600px;
 }
 
 .hero-description{
-    font-size: 18px;
-    line-height: 1.7;
-    color: #777;
-    margin-bottom: 30px;
+   font-size: 18px;
+    line-height: 1.8;
+    color: #ffffff;
+    max-width: 450px;
+    margin-bottom: 35px;
 }
 
 .explore-btn{
