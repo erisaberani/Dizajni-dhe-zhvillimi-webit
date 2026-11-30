@@ -4,16 +4,27 @@
     box-sizing: border-box;
 }
 
-body{
+body {
     background-color: #F5EFEB;
     font-family: Georgia, 'Times New Roman', Times, serif;
     color: #292929;
     min-height: 100vh;
+}
+
+
+body:has(.login-container) {
     display: flex;
     justify-content: center;
     align-items: center;
     padding: 30px;
 }
+body:has(.register-container) {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
 .login-container{
     display: flex;
     width: 100%;
@@ -154,8 +165,184 @@ body{
     .welcome-text h1{
         font-size: 38px;
     }
-    .login-form-secion{
+    .login-form-section{
         width: 100%;
         padding: 40px 25px;
+    }
+}
+
+.register-container {
+    display: flex;
+    width: 100%;
+    max-width: 1250px;
+    min-height: 700px;
+    background-color: #fffaf7;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.08);
+}
+
+.register-image {
+    width: 40%;
+    background-image:
+        linear-gradient(rgba(40,20,35,0.25), rgba(40,20,35,0.4)),
+        url("images/Gemini_Generated_Image_dgy0d6dgy0d6dgy0.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.register-image .logo{
+    color:white;
+    font-size: 28px;
+    text-decoration: none;
+}
+
+.register-image .welcome-text h1 {
+    color: white;
+    font-size: 48px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.register-image .welcome-text p {
+    color: white;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.register-form-section {
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 50px;
+}
+
+
+.register-form-section .subtitle {
+    text-align: center;
+    color: #77716a;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+.register-form-section .form-content {
+    width: 100%;
+    max-width: 450px;
+}
+
+ #registerForm{
+    display: flex;
+    flex-direction:column;
+    gap: 18px;
+ }
+
+ .form-group{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+ }
+
+ .form-group label,
+ .form-group p{
+    color: #292929;
+    font-size: 14px;
+ }
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type=password],
+.form-group select{
+    width:100%;
+    padding: 13px 15px;
+    border: 1px solid #d8b5c5;
+    border-radius: 8px;
+    background-color: #fffaf7;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #a47791;
+    box-shadow: 0 0 7px rgba(164,119,145,0.2);
+}
+
+.form-group input[type="radio"]{
+    accent-color: #a47791 ;
+    margin-right: 6px;
+}
+
+#togglePassword {
+    width: fit-content;
+    border: none;
+    background: none;
+    color: #a47791;
+    font-family: Georgia, serif;
+    cursor: pointer;
+}
+
+.register-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 30px;
+    background-color: #a47791;
+    color: white;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+
+.register-btn:hover{
+    background-color: #292929;
+    transform: translateY(-2px);
+}
+
+.login-text {
+    text-align: center;
+    margin-top: 22px;
+    color: #77716a;
+    font-size: 14px;
+}
+
+.login-text a {
+    color: #a47791;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.login-text:hover{
+    text-decoration: underline;
+}
+
+@media (max-width: 800px) {
+    body:has(.register-container) {
+        padding: 15px;
+    }
+
+    .register-container {
+        flex-direction: column;
+    }
+
+    .register-image,
+    .register-form-section {
+        width: 100%;
+    }
+
+    .register-image {
+        min-height: 300px;
+    }
+
+    .register-form-section {
+        padding: 35px 20px;
     }
 }
