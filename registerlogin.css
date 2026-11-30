@@ -1,0 +1,161 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #F5EFEB;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #292929;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+.login-container{
+    display: flex;
+    width: 100%;
+    max-width: 1250px;
+    min-height: 700px;
+    background-color:#fffaf7 ;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.08);
+}
+.login-image{
+    width: 40%;
+    background-image: url(images/Gemini_Generated_Image_dgy0d6dgy0d6dgy0.jpg);
+    background-size:cover ;
+    background-position: center;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: white;
+}
+.logo{
+    font-size: 30px;
+    color: white;
+    text-decoration: none;
+}
+.welcome-text h1{
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+.welcome-text p{
+    font-size: 22px;
+    font-style: italic;
+}
+.login-form-section{
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+}
+.form-content{
+    width: 100%;
+    max-width: 450px;
+}
+.form-content h2{
+    text-align: center;
+    font-size: 55px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+.subtitle{
+    text-align:center;
+    color:  #77716a;
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+.input-group{
+    margin-bottom: 25px;
+}
+.input-group label{
+    display: block;
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+.input-group input{
+    width: 100%;
+    padding: 17px;
+    border: 1px solid #c9a5b5 ;
+    border-radius: 12px;
+    background-color: transparent;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+.input-group input:focus{
+    border-color:#a47791 ;
+    box-shadow: 0 0 8px rgba(164,119,145,0.2);
+}
+.form-options{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+.remember{
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+.form-options a, 
+.signup-text a{
+    color: #a47791;
+
+}
+.login-btn{
+    width: 100%;
+    padding: 17px;
+    background-color:#b38aa2;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.login-btn:hover{
+    background-color: #292929;
+    transform: translateY(-3px);
+}
+.signup-text{
+    text-align: center;
+    margin-top: 30px
+}
+.back-home{
+    display: block;
+    text-align: center;
+    margin-top: 25px;
+    color: #77716a;
+    text-decoration: none;
+    font-size: 14px;
+}
+@media(max-width:800px){
+    body{
+        padding: 15px;
+    }
+    .login-container{
+        flex-direction: column;
+    }
+    .login-image{
+        width: 100%;
+        min-height: 280px;
+    }
+    .welcome-text h1{
+        font-size: 38px;
+    }
+    .login-form-secion{
+        width: 100%;
+        padding: 40px 25px;
+    }
+}
