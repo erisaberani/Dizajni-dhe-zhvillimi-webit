@@ -364,3 +364,120 @@ nav{
     border-radius: 10px;
 }
 
+.discover-hero{
+    min-height: 400px;
+    padding: 55px 45px 40px;
+    background:linear-gradient(
+        135deg,
+        #F5EFEB,
+        #E9DCE3,
+        #D8B5C5
+    );
+    border-radius: 25px;
+    text-align:center;
+    color:#292929
+}
+
+
+.discover-hero p:first-child{
+    color: #a47791;
+    font-size:14px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+
+}
+
+.discover-hero h1{
+    font-size: 55px;
+    font-weight:normal;
+    line-height: 1.1;
+    color:#292929;
+    margin-bottom: 20px;
+
+}
+
+.discover-hero p:last-child{
+    color: #66545e;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 600px;
+    margin: auto;
+}
+
+@media (max-width: 768px){
+    .discover-hero{
+        padding: 45px 20px;
+
+    }
+
+    .discover-hero h1{
+        font-size: 38px;
+    }
+}
+
+
+.destinations{
+    background-color:#F5EFEB;
+    padding: 40px 45px;
+}
+
+.destination-cards{
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+}
+
+.destination-card{
+    flex: 0 0 32%;
+    min-width: 260px;
+    background-color: #fffaf7;
+    border-radius: 16px;
+    padding: 22px;
+    display:flex;
+    flex-direction: column;
+}
+
+.destination-card h2 {
+    color: #292929;
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.destination-card .distance {
+    color: #a47791;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.destination-card img{
+    width: 190px;
+    height: 190px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position:center;
+    align-self: center;
+    margin-bottom: 25px;
+}
+
+
+.explore-link{
+    color:#292929;
+    text-decoration: none;
+    font-size: 14px;
+    margin-top:auto;
+    transition: 0.3s ease;
+
+}
+
+.explore-link:hover{
+    color:#a47791;
+}
+
+.slide-line{
+    width: 50px;
+    height: 1px;
+    background-color: #D8B5C5;
+    margin:28px auto 0;
+}
+
