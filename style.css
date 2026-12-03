@@ -68,18 +68,71 @@ nav{
     display: flex;
     align-items: center;
     padding: 60px 10%;
-    background-image: url("images/Gemini_Generated_Image_dgy0d6dgy0d6dgy0.jpg");
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-sliders{
+    position: absolute;
+    inset:0;
+    z-index:0;
+
+}
+
+.hero-slide{
+    position: absolute;
+    inset:0;
     background-size: cover;
     background-position: center;
-    background-repeat: no-repeat;
-    background-color: rgba(30, 20, 35, 0.2);
+    opacity:0;
+    transition: opacity 1s ease;
+
+}
+
+.hero-slide.active{
+    opacity:1;
+}
+
+.hero-overlay{
+    position:absolute;
+    inset:0;
+    background: rgba(30, 20 , 35, 0.35);
+    z-index:1;
 }
 
 
 .hero-content {
     max-width: 650px;
+    position: relative;
+    z-index: 2;
 }
 
+.slider-arrow{
+    position: absolute;
+    top: 50%;
+    transform:translateY(-50%);
+    z-index: 2;
+    background: rgba(225 , 255 , 255 , 0.25);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.slider-arrow:hover{
+    background: #a47791;
+}
+
+.pre{
+    left: 25px;
+}
+ .next{
+    right: 25px;
+ }
 .hero-subtitle{
     font-size: 55px;
     line-height: 1.2;
