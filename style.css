@@ -480,6 +480,34 @@ nav{
     background-color: #D8B5C5;
     margin:28px auto 0;
 }
+
+
+.slider-line span{
+    display: block;
+    width: 0%;
+    height: 100%;
+    background-color: #a47791;
+    transition: width 0.2s ease;
+}
+
+.favorite-btn{
+    align-self: flex-end;
+    border: none;
+    background:none;
+    color:#a47791;
+    font-size: 27px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.favorite-btn:hover{
+    transform: scale(1.2);
+}
+
+.favorite-btn.active{
+    color:#a47791;
+}
+
 .favorites-container{
     width:100%;
     min-height:100vh;
