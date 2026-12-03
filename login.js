@@ -6,7 +6,7 @@ loginForm.addEventListener("submit",function(event){
     const email=document.getElementById("email").value.trim();
     const password=document.getElementById("password").value;
 
-    const savedUser = JSON.parse(this.localStorage.getItem("user"));
+    const savedUser = JSON.parse(localStorage.getItem("user"));
 
     if(email === ""  || password === "" ){
         alert("Please fill in all fields!");
