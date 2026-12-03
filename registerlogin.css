@@ -39,7 +39,7 @@ body:has(.register-container) {
     width: 40%;
     background-image:
     linear-gradient(rgba(40,20,35,0.25), rgba(40,20,35,0.4)),
-     url(images/Gemini_Generated_Image_dgy0d6dgy0d6dgy0.jpg);
+     url(images/slider3.jpg);
     background-size:cover ;
     background-position: center;
     padding: 50px;
@@ -188,7 +188,7 @@ body:has(.register-container) {
     width: 40%;
     background-image:
         linear-gradient(rgba(40,20,35,0.25), rgba(40,20,35,0.4)),
-        url("images/Gemini_Generated_Image_dgy0d6dgy0d6dgy0.jpg");
+        url("images/slider3.jpg");
     background-size: cover;
     background-position: center;
     padding: 50px;
