@@ -1,19 +1,31 @@
-const savedDestination= JSON.parse(localStorage.getItem("selectedDestination")
-);
+const savedDestination= JSON.parse(localStorage.getItem("selectedDestination"));
 
 const recommendedPlace=document.querySelector(".recommended-place");
 
 if(savedDestination){
 
+    const placeImage=document.createElement("img");
+    placeImage.src=savedDestination.image;
+    placeImage.alt=savedDestination.image;
+
+    const placeInfo=document.createElement("div");
+    placeInfo.classList.add("place-info");
+
     const placeTitle=document.createElement("h3");
-    placeTitle.textContent=savedDestination.name + "," + savedDestination.country;
+    placeTitle.textContent=savedDestination.name + " , " + savedDestination.country;
 
+    const placeDescription = document.createElement("p");
+    placeDescription.textContent = savedDestination.description;
 
-    const placeDescription=document.createElement("p");
-    placeDescription.textContent=savedDestination.description;
+    const locationIcon = document.createElement("p");
+    locationIcon.textContent = "📍 " + savedDestination.country;
 
-    recommendedPlace.appendChild(placeTitle);
-    recommendedPlace.appendChild(placeDescription);
+    placeInfo.appendChild(placeTitle);
+    placeInfo.appendChild(placeDescription);
+    placeInfo.appendChild(locationIcon);
+
+    recommendedPlace.appendChild(placeImage);
+    recommendedPlace.appendChild(placeInfo);
 
 
 }else{
