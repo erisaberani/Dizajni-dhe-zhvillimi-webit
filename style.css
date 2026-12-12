@@ -1,3 +1,4 @@
+/*Fillimi */
 *{
     margin: 0;
     padding: 0;
@@ -12,6 +13,7 @@ body{
     
 }
 
+/*pjesa headerit dhe navigacionit*/
 header{
     padding: 25px 7%;
 }
@@ -62,7 +64,7 @@ nav{
 .login-btn:hover{
     color:#a47791;
 }
-
+/* Slideri*/
 .hero {
     min-height: 75vh;
     display: flex;
@@ -133,6 +135,7 @@ nav{
  .next{
     right: 25px;
  }
+
 .hero-subtitle{
     font-size: 55px;
     line-height: 1.2;
@@ -176,6 +179,7 @@ nav{
     box-shadow: #29251f;
 }
 
+/* Faqja decide for me*/
 .decide-container{
     max-width: 1200px;
     margin: 40px auto;
@@ -416,7 +420,7 @@ nav{
     background: #a47791;
     border-radius: 10px;
 }
-
+/* Faqja Discover*/
 .discover-hero{
     min-height: 400px;
     padding: 55px 45px 40px;
@@ -560,7 +564,7 @@ nav{
 .favorite-btn.active{
     color:#a47791;
 }
-
+/* CSS I FAQES FAVORITES*/
 .favorites-container{
     width:100%;
     min-height:100vh;
@@ -716,6 +720,7 @@ nav{
         font-size:12px;
     }
 
+    /*CSS I FAQES MAP*/
 .map-section{
     text-align:center;
     padding:80px 20px 60px;
@@ -836,5 +841,158 @@ nav{
     }
     .map-container{
         height:3000px;
+    }
+}
+
+/*PERMIRESIMI I FAQES DISCOVER*/
+.spot-week{
+    padding: 70px 45px;
+    background-color: #F5EFEB;
+}
+
+.spot-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+.subtitle,
+.section-subtitle {
+  color: #a47791;
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+.spot-heading h2 {
+    color: #292929;
+    font-size: 38px;
+    font-weight: normal;
+    margin-top: 12px;
+}
+
+.spot-card{
+    display: flex;
+    align-items: center;
+    max-width: 1100px;
+    margin: auto;
+    background-color: #fffaf7;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.spot-card img {
+  flex: 0 0 48%;
+  width: 48%;
+  min-height: 320px;
+  max-height: 380px;
+  object-fit: cover;
+  display: block;
+}
+
+.spot-info{
+    flex: 1;
+    padding: 35px;
+
+}
+
+.spot-label{
+    color:#a47791;
+    font-size:12px;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.spot-info h3 {
+  color: #292929;
+  font-size: 24px;
+  font-weight: normal;
+  margin-bottom: 12px;
+}
+
+.spot-info p {
+    color:#66545e;
+    font-size:15px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.hidden-gems{
+    padding: 70px 45px;
+    background-color: #E5D9E0;
+
+}
+
+.hidden-heading{
+    text-align: center;
+    margin-bottom:40px ;
+}
+
+.hidden-heading h2 {
+    color: #292929;
+    font-size: 40px;
+    font-weight: normal;
+    margin: 12px 0 15px;
+}
+
+.hidden-heading p:last-child {
+    color: #66545e;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.hidden-cards{
+    display: flex;
+    gap:25px;
+    max-width:1100px;
+    margin: auto;
+}
+
+.hidden-card{
+    flex: 1;
+    background-color: #fffaf7;
+    border-radius: 16px;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.hidden-card:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(41, 41, 41, 0.10);
+}
+
+.hidden-card img{
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+
+}
+
+.hidden-card h3 {
+    color: #292929;
+    font-size: 21px;
+    font-weight: normal;
+    margin: 20px 20px 8px;
+}
+.hidden-card p {
+    color: #66545e;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0 20px 22px;
+}
+
+@media (max-width: 768px){
+
+    .spot-card img{
+        width: 100%;
+        height: 260px;
+    }
+
+    .spot-info{
+        padding: 25px;
+    }
+    .hidden-cards{
+        flex-direction: column;
+    }
+    .spot-week h2,
+    .hidden-heading h2{
+        font-size: 32px;
     }
 }

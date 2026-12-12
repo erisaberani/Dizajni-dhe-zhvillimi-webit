@@ -26,10 +26,25 @@ registerForm.addEventListener("submit", function(event){
     const confirmPassword = document.getElementById("confirmPassword").value;
     const country = document.getElementById("country").value;
 
-    if (password !== confirmPassword) {
-        alert("Passwords do not match!");
+   if(password.length < 8){
+    alert("Password must contain at least 8 characters!");
+    return;
+   }
+
+   if(!/[A-Z]/.test(password)){
+    alert("Password must contain at least one uppercase letter!");
+    return;
+   }
+
+   if(!/[A-Z]/.test(password)){
+    alert("Password must contain at least one number!");
         return;
-    }
+   }
+    
+   if(password!== confirmPassword){
+    alert("Passwords do not match");
+    return;
+   }
     const user={
         firstName:firstName,
         lastName:lastName,
