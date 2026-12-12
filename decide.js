@@ -21,32 +21,38 @@ decideBtn.addEventListener("click",function(){
 
     if(mood==="relaxed" && company==="alone"){
         destination={
-            name:"Lake Como", country:"Italy", latitude:46.0167, longitude:9.2667, description:"Enjoy peaceful views,beautiful nature and a relaxing atmosphere."
+            name:"Lake Como", country:"Italy", latitude:46.0167, longitude:9.2667, description:"Enjoy peaceful views,beautiful nature and a relaxing atmosphere.",
+            image:"images/LakeComo.jpg"
         };
     }
     else if(mood==="adventure" && company==="friends"){
         destination={
-            name:"Iceland",country:"Iceland",latitude:64.9631,longitude:-19.0208,description:"Discover breathtaking landscapes and exciting adventures."
+            name:"Iceland",country:"Iceland",latitude:64.9631,longitude:-19.0208,description:"Discover breathtaking landscapes and exciting adventures.",
+        image:"images/iceland.jpg"
         };
     }
     else if(mood==="romantic" && company==="partner"){
         destination={
-            name:"Santorini",country:"Greece",latitude:36.3932,longitude:25.4615,description:"Enjoy romantic sunsets and unforgettable moments together."
+            name:"Santorini",country:"Greece",latitude:36.3932,longitude:25.4615,description:"Enjoy romantic sunsets and unforgettable moments together.",
+            image:"images/santorini.jpg"
         };
     }
     else if(mood==="social" && company==="friends"){
         destination={
-            name:"Barcelona",country:"Spain",latitude:41.3851,longitude:2.1734,description:"Explore a lively city full of culture,food and fun."
+            name:"Barcelona",country:"Spain",latitude:41.3851,longitude:2.1734,description:"Explore a lively city full of culture,food and fun.",
+            image:"images/barcelona.jpg"
         };
     }
     else if(mood==="relaxed" && company==="family"){
         destination={
-            name:"Swiss Alps",country:"Switzerland",latitude:46.8182,longitude:8.2275,description:"Spend quality time surronded by beautiful mountain scenery."
+            name:"Swiss Alps",country:"Switzerland",latitude:46.8182,longitude:8.2275,description:"Spend quality time surronded by beautiful mountain scenery.",
+            image:"images/alps.jpg"
         };
     }
     else{
         destination={
-            name:"Paris",country:"France",latitude:48.8566,longitude:2.3522,description:"Discover a beautiful destination with something special for everyone."
+            name:"Paris",country:"France",latitude:48.8566,longitude:2.3522,description:"Discover a beautiful destination with something special for everyone.",
+            image:"images/paris-cafe.jpg"
         };
     }
 
@@ -54,5 +60,5 @@ decideBtn.addEventListener("click",function(){
     resultText.textContent=destination.description;
 
     localStorage.setItem("selectedDestination",JSON.stringify(destination));
-    result.scrollIntoView({behavior:"smooth"});
+    window.location.href = "map.html";
 });
