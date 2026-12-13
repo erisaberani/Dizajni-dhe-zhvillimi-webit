@@ -1,4 +1,11 @@
-const savedDestination= JSON.parse(localStorage.getItem("selectedDestination"));
+let savedDestination=null;
+
+try{
+    savedDestination=JSON.parse(localStorage.getItem("selectedDestination"));
+}catch(error){
+    savedDestination=null;
+}
+
 
 const recommendedPlace=document.querySelector(".recommended-place");
 
@@ -6,7 +13,7 @@ if(savedDestination){
 
     const placeImage=document.createElement("img");
     placeImage.src=savedDestination.image;
-    placeImage.alt=savedDestination.image;
+    placeImage.alt=savedDestination.name;
 
     const placeInfo=document.createElement("div");
     placeInfo.classList.add("place-info");

@@ -31,7 +31,7 @@ registerForm.addEventListener("submit", function(event){
     return;
    }
 
-   if(!/[A-Z]/.test(password)){
+   if(!/[0-9]/.test(password)){
     alert("Password must contain at least one uppercase letter!");
     return;
    }

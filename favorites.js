@@ -1,23 +1,19 @@
 const favoritesList=document.getElementById("favoritesList");
 const favoritesCount=document.getElementById("favoritesCount");
 
-let favorites=JSON.parse(localStorage.getItem("favorites"))||[];
+let favorites=[];
+
+try{
+    const storedFavorites=JSON.parse(localStorage.getItem("favorites"));
+    favorites=Array.isArray(storedFavorites)?storedFavorites:[];
+}catch(error){
+    favorites=[];
+}
 function displayFavorites(){
-
-    const existingNmaes=Array.from(
-        favoritesList.querySelectorAll(".favorite-info h3")
-    ).map(function(item){
-        return item.textContent.trim();
-    });
-
-    favoritesList.querySelectorAll(".saved-card").forEach(function(card){
+    favoritesList.querySelectorAll(".favorite-card").forEach(function(card){
         card.remove();
     });
     favorites.forEach(function(place){
-        if(existingNmaes.includes(place.name)){
-            return;
-        }
-
         const card=document.createElement("article");
         card.classList.add("favorite-card","saved-card");
 
@@ -46,6 +42,6 @@ function displayFavorites(){
     });
     const totalPlaces=favoritesList.querySelectorAll(".favorite-card").length;
 
-    favoritesCount.textContent=totalPlaces + (totalPlaces === 1 ? "place" : " places");
+    favoritesCount.textContent=totalPlaces + (totalPlaces === 1 ? " place" : " places");
 }
 displayFavorites();

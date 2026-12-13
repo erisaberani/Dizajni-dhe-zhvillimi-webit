@@ -1,6 +1,13 @@
 const favoriteButtons= document.querySelectorAll(".favorite-btn");
 
-let favorites=JSON.parse(localStorage.getItem("favorites")) || [];
+let favorites=[];
+
+try{
+    const storedFavorites=JSON.parse(localStorage.getItem("favorites"));
+    favorites=Array.isArray(storedFavorites)?storedFavorites:[];
+}catch(error){
+    favorites=[];
+}
 
 favoriteButtons.forEach(function(button){
 
@@ -42,3 +49,25 @@ favoriteButtons.forEach(function(button){
     });
 
 });
+
+
+const exploreSpot=document.getElementById("exploreSpot");
+if (exploreSpot){
+exploreSpot.addEventListener("click", function(event) {
+    event.preventDefault();
+
+    const spot={
+        name:"Tropical Garden Café",
+        country:"Ubud, Bali, Indonesia",
+         latitude: -8.5069,
+         longitude: 115.2625,
+         description:"A beautiful tropical café surrounded by lush greenery in Bali.",
+         image:"images/spotoftheweek.jpg"
+
+    };
+
+    localStorage.setItem("selectedDestination", JSON.stringify(spot));
+    window.location.href = "map.html";
+
+});
+}
